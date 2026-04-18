@@ -1,0 +1,26 @@
+div{
+    border: 2px solid rgb(113, 174, 253);
+    position: absolute;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    border: 300px;
+    
+}
+button{
+    width: 50px;
+    height: 50px;
+    border-width: 0px;
+    background-color: rgb(163, 211, 178);
+}
+textarea{
+    width: 97%;
+    height: 50px;
+    text-align: center;
+    outline: 4px solid rgb(38, 88, 55);
+
+
+}
+h3{
+    text-align: center;
+}
